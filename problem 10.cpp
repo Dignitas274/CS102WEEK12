@@ -1,0 +1,20 @@
+//problem10
+#include <iostream>
+#include <vector>
+using namespace std;
+int singleNumber(vector<int>& vec) {
+    int result = 0;
+    for (int i = 0; i < vec.size(); i++) {
+        result ^= vec[i];
+    }
+    return result;
+}
+int main() {
+    vector<int> v;
+    int t;
+    while (cin >> t) {
+        v.push_back(t);
+    }
+    cout << singleNumber(v);
+    return 0;
+}
